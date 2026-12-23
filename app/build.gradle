@@ -1,0 +1,31 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.smlecoprintv08.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.smlecoprintv08.app"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "0.0.8"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // 100% Native Android SDK - bebas error Duplicate class / Kotlin
+}
